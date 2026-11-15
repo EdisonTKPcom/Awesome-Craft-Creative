@@ -6,9 +6,9 @@
 
 <img src="assets/craft-creative.svg" alt="Pixel-art studio with a window, an easel, a colour palette, a vector path, a waveform and a film strip, labelled CRAFT CREATIVE" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-59-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-60-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-11-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-769.4k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-770.8k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Creative?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Creative/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Creative?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Creative/commits/main)
 
@@ -45,11 +45,11 @@ The featured Craft App Suite is young, and many of its apps describe themselves 
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">59</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">60</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">11</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">769.4k</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">133.5k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">54/59</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">770.8k</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">133.6k</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">55/60</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">9</span></h2>languages</td>
 </tr>
 </table>
@@ -71,8 +71,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags for the other repositories are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-15. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-15. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-15. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">769.4k</span>) and combined forks (<span class="ev-est">133.5k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted.
-- Pushed in the last 30 days (<span class="ev-est">54/59</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed repositories whose FACT last-push date is on or after 2026-10-16.
+- Combined stars (<span class="ev-est">770.8k</span>) and combined forks (<span class="ev-est">133.6k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted.
+- Pushed in the last 30 days (<span class="ev-est">55/60</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed repositories whose FACT last-push date is on or after 2026-10-16.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -107,7 +107,7 @@ pie showData
     "Video" : 40861
     "Motion and compositing" : 7768
     "Animation" : 13262
-    "3D and CAD" : 79581
+    "3D and CAD" : 81026
     "Audio" : 35169
     "Layout and documents" : 62504
     "Interface design" : 62377
@@ -116,7 +116,7 @@ pie showData
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-26-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-12-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-11-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-3-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-1-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![MPL-2.0](https://img.shields.io/badge/MPL--2.0-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-26-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-13-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-11-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-3-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-1-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![MPL-2.0](https://img.shields.io/badge/MPL--2.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Read each project licence before you use it commercially.
 
@@ -207,8 +207,9 @@ Node-based and 2D motion-graphics tools. Blender, listed under 3D and CAD, is al
 
 ## 3D and CAD
 
-3D creation, parametric CAD, mesh processing and texture painting. Blender's GitHub tree is an official mirror of the upstream source.
+3D creation, parametric CAD, mesh processing, texture painting and procedural 3D worlds. Blender's GitHub tree is an official mirror of the upstream source.
 
+- [3DWorld](https://github.com/fegennari/3DWorld) - Procedural 3D game engine in C++ and OpenGL that generates terrain, cities, buildings and a universe, with physics simulation. ![Stars](https://img.shields.io/github/stars/fegennari/3DWorld?style=flat-square&label=%E2%AD%90)
 - [ArmorPaint](https://github.com/armory3d/armorpaint) - 3D PBR texture painting tool. GitHub reports no standard SPDX licence, so read the repository, including any licence files in the tree, before you use it. ![Stars](https://img.shields.io/github/stars/armory3d/armorpaint?style=flat-square&label=%E2%AD%90)
 - [Blender](https://github.com/blender/blender) - Official GitHub mirror of Blender, the 3D creation suite, also widely used for motion graphics and compositing. GitHub reports no standard SPDX licence, so read the repository, including any licence files in the tree, before you use it. ![Stars](https://img.shields.io/github/stars/blender/blender?style=flat-square&label=%E2%AD%90)
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source tree of FreeCAD, a multiplatform parametric 3D modeller. ![Stars](https://img.shields.io/github/stars/FreeCAD/FreeCAD?style=flat-square&label=%E2%AD%90)
