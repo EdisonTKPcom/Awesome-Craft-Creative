@@ -6,9 +6,9 @@
 
 <img src="assets/craft-creative.svg" alt="Pixel-art studio with a window, an easel, a colour palette, a vector path, a waveform and a film strip, labelled CRAFT CREATIVE" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-62-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-63-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-11-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-771.8k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-879.7k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Creative?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Creative/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Creative?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Creative/commits/main)
 
@@ -45,11 +45,11 @@ The featured Craft App Suite is young, and many of its apps describe themselves 
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">62</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">63</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">11</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">771.8k</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">133.8k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">57/62</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">879.7k</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">146.0k</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">58/63</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">10</span></h2>languages</td>
 </tr>
 </table>
@@ -71,8 +71,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags for the other repositories are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-15. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-15. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-15. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">771.8k</span>) and combined forks (<span class="ev-est">133.8k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted.
-- Pushed in the last 30 days (<span class="ev-est">57/62</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed repositories whose FACT last-push date is on or after 2026-10-16.
+- Combined stars (<span class="ev-est">879.7k</span>) and combined forks (<span class="ev-est">146.0k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted.
+- Pushed in the last 30 days (<span class="ev-est">58/63</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed repositories whose FACT last-push date is on or after 2026-10-16.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -81,16 +81,16 @@ Star counts in this table are FACT values from the snapshot. The bars are only a
 
 <table>
 <tr><th>Rank</th><th>Project</th><th>Kind</th><th align="right">Stars</th><th></th></tr>
-<tr><td align="center">🥇</td><td><b>Stirling PDF</b></td><td>PDF</td><td align="right"><span class="ev-fact">96.6k</span></td><td><code>████████████████████</code></td></tr>
-<tr><td align="center">🥈</td><td><b>PhotoCraft</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">79.5k</span></td><td><code>████████████████</code></td></tr>
-<tr><td align="center">🥉</td><td><b>Penpot</b></td><td>Interface design</td><td align="right"><span class="ev-fact">62.4k</span></td><td><code>█████████████</code></td></tr>
-<tr><td align="center">4</td><td><b>Typst</b></td><td>Layout and documents</td><td align="right"><span class="ev-fact">57.2k</span></td><td><code>████████████</code></td></tr>
-<tr><td align="center">5</td><td><b>ArtCraft</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">41.1k</span></td><td><code>█████████</code></td></tr>
-<tr><td align="center">6</td><td><b>FreeCAD</b></td><td>3D and CAD</td><td align="right"><span class="ev-fact">35.5k</span></td><td><code>███████</code></td></tr>
-<tr><td align="center">7</td><td><b>Craft Anything</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">33.4k</span></td><td><code>███████</code></td></tr>
-<tr><td align="center">8</td><td><b>Graphite</b></td><td>Vector</td><td align="right"><span class="ev-fact">27.9k</span></td><td><code>██████</code></td></tr>
-<tr><td align="center">9</td><td><b>Blender</b></td><td>3D and CAD</td><td align="right"><span class="ev-fact">22.0k</span></td><td><code>█████</code></td></tr>
-<tr><td align="center">10</td><td><b>PdfCraft</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">20.8k</span></td><td><code>████</code></td></tr>
+<tr><td align="center">🥇</td><td><b>OpenDesign</b></td><td>Interface design</td><td align="right"><span class="ev-fact">107.9k</span></td><td><code>████████████████████</code></td></tr>
+<tr><td align="center">🥈</td><td><b>Stirling PDF</b></td><td>PDF</td><td align="right"><span class="ev-fact">96.6k</span></td><td><code>██████████████████</code></td></tr>
+<tr><td align="center">🥉</td><td><b>PhotoCraft</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">79.5k</span></td><td><code>███████████████</code></td></tr>
+<tr><td align="center">4</td><td><b>Penpot</b></td><td>Interface design</td><td align="right"><span class="ev-fact">62.4k</span></td><td><code>████████████</code></td></tr>
+<tr><td align="center">5</td><td><b>Typst</b></td><td>Layout and documents</td><td align="right"><span class="ev-fact">57.2k</span></td><td><code>███████████</code></td></tr>
+<tr><td align="center">6</td><td><b>ArtCraft</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">41.1k</span></td><td><code>████████</code></td></tr>
+<tr><td align="center">7</td><td><b>FreeCAD</b></td><td>3D and CAD</td><td align="right"><span class="ev-fact">35.5k</span></td><td><code>███████</code></td></tr>
+<tr><td align="center">8</td><td><b>Craft Anything</b></td><td>Craft App Suite</td><td align="right"><span class="ev-fact">33.4k</span></td><td><code>██████</code></td></tr>
+<tr><td align="center">9</td><td><b>Graphite</b></td><td>Vector</td><td align="right"><span class="ev-fact">27.9k</span></td><td><code>█████</code></td></tr>
+<tr><td align="center">10</td><td><b>Blender</b></td><td>3D and CAD</td><td align="right"><span class="ev-fact">22.0k</span></td><td><code>████</code></td></tr>
 </table>
 
 
@@ -110,13 +110,13 @@ pie showData
     "3D and CAD" : 81991
     "Audio" : 35169
     "Layout and documents" : 62504
-    "Interface design" : 62377
+    "Interface design" : 170312
     "PDF" : 102699
 ```
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-26-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-14-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-11-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-3-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-2-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![MPL-2.0](https://img.shields.io/badge/MPL--2.0-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-27-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-14-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-11-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-3-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-2-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![MPL-2.0](https://img.shields.io/badge/MPL--2.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Read each project licence before you use it commercially.
 
@@ -238,6 +238,7 @@ Desktop publishing, office documents and markup-based typesetting. LibreOffice a
 
 Open-source interface design and prototyping. FigCraft, in the Craft App Suite above, is another tool in this area.
 
+- [OpenDesign](https://github.com/nexu-io/open-design) - A collaborative, local-first AI design-agent workspace for motion, prototypes, websites, apps, dashboards, presentations, images and video. It can use a coding agent you already have, or OpenDesign Cloud. Apache-2.0. The project also offers optional paid OpenDesign Go credits for hosted models. ![Stars](https://img.shields.io/github/stars/nexu-io/open-design?style=flat-square&label=%E2%AD%90)
 - [Penpot](https://github.com/penpot/penpot) - Open-source design and prototyping platform for product teams, with a web-based interface. ![Stars](https://img.shields.io/github/stars/penpot/penpot?style=flat-square&label=%E2%AD%90)
 
 ## PDF
