@@ -57,3 +57,5 @@ typst/typst	57205	1796	Apache-2.0	Rust	2026-10-28
 penpot/penpot	62377	4418	MPL-2.0	Clojure	2026-11-14
 Stirling-Tools/Stirling-PDF	96648	9359	NOASSERTION	TypeScript	2026-11-15
 pdfarranger/pdfarranger	6051	330	GPL-3.0	Python	2026-11-13
+fegennari/3DWorld	1445	116	GPL-3.0	C++	2026-11-15
+tordanik/OSM2World	807	150	MIT	Java	2026-11-10
