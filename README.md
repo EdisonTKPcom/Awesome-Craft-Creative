@@ -170,14 +170,14 @@ Open-source photo editors, raw developers and painting apps. GIMP's GitHub tree 
 - [Krita](https://github.com/KDE/krita) - Digital painting and illustration app, built on KDE and Qt. ![Stars](https://img.shields.io/github/stars/KDE/krita?style=flat-square&label=%E2%AD%90)
 - [MyPaint](https://github.com/mypaint/mypaint) - Painting app designed for graphics tablets, with a simple interface and a focus on brushes. ![Stars](https://img.shields.io/github/stars/mypaint/mypaint?style=flat-square&label=%E2%AD%90)
 - [Pinta](https://github.com/PintaProject/Pinta) - Simple GTK painting and image-editing program. ![Stars](https://img.shields.io/github/stars/PintaProject/Pinta?style=flat-square&label=%E2%AD%90)
-- [RawTherapee](https://github.com/Beep6581/RawTherapee) - Cross-platform raw photo processing program. ![Stars](https://img.shields.io/github/stars/Beep6581/RawTherapee?style=flat-square&label=%E2%AD%90)
+- [RawTherapee](https://github.com/RawTherapee/RawTherapee) - Cross-platform raw photo processing program. ![Stars](https://img.shields.io/github/stars/RawTherapee/RawTherapee?style=flat-square&label=%E2%AD%90)
 
 ## Vector
 
 Vector drawing tools, including Inkscape's official GitLab project (linked from its GitHub presence) and Graphite, a newer Rust-based editor.
 
 - [Graphite](https://github.com/GraphiteEditor/Graphite) - 2D content-creation app for graphic design and digital art, with a node-based procedural graphics engine, written in Rust. ![Stars](https://img.shields.io/github/stars/GraphiteEditor/Graphite?style=flat-square&label=%E2%AD%90)
-- [Inkscape](https://github.com/inkscape/inkscape) - Vector graphics editor. Official development is on GitLab, not on this GitHub repository, which last saw a push on 2022-03-03, and GitHub reports no licence file, so read the official tree before you use it. ![Stars](https://img.shields.io/github/stars/inkscape/inkscape?style=flat-square&label=%E2%AD%90)
+- [Inkscape](https://github.com/inkscape/inkscape) - Vector graphics editor. Official development is on GitLab, not on this GitHub repository, which last saw a push on 2022-03-03, and GitHub reports no licence file, so read the official tree before you use it. Stale: last push 2022-03-03, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/inkscape/inkscape?style=flat-square&label=%E2%AD%90)
 
 ## Video
 
@@ -185,7 +185,7 @@ Non-linear and multitrack video editors. Olive's last recorded push in this snap
 
 - [Flowblade](https://github.com/jliljebl/flowblade) - Multitrack video editor for Linux. ![Stars](https://img.shields.io/github/stars/jliljebl/flowblade?style=flat-square&label=%E2%AD%90)
 - [Kdenlive](https://github.com/KDE/kdenlive) - Video editor based on the MLT framework and KDE Frameworks. ![Stars](https://img.shields.io/github/stars/KDE/kdenlive?style=flat-square&label=%E2%AD%90)
-- [Olive](https://github.com/olive-editor/olive) - Non-linear video editor. This snapshot last saw a push on 2024-12-05. ![Stars](https://img.shields.io/github/stars/olive-editor/olive?style=flat-square&label=%E2%AD%90)
+- [Olive](https://github.com/olive-editor/olive) - Non-linear video editor. This snapshot last saw a push on 2024-12-05. Stale: last push 2024-12-05, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/olive-editor/olive?style=flat-square&label=%E2%AD%90)
 - [OpenShot](https://github.com/OpenShot/openshot-qt) - Cross-platform video editor. GitHub reports no standard SPDX licence, so read the repository, including any licence files in the tree, before you use it. ![Stars](https://img.shields.io/github/stars/OpenShot/openshot-qt?style=flat-square&label=%E2%AD%90)
 - [Shotcut](https://github.com/mltframework/shotcut) - Cross-platform video editor built with Qt and the MLT framework. ![Stars](https://img.shields.io/github/stars/mltframework/shotcut?style=flat-square&label=%E2%AD%90)
 
