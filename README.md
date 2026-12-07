@@ -183,6 +183,7 @@ Vector drawing tools, including Inkscape's official GitLab project (linked from 
 
 Non-linear and multitrack video editors. Olive's last recorded push in this snapshot was on 2024-12-05, so check the project before you rely on it.
 
+- [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where AI agents and people edit the same multitrack timeline over MCP. Preview release; source is MIT, desktop packages bundle GPLv3 FFmpeg. ![Stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=flat-square&label=%E2%AD%90)
 - [Flowblade](https://github.com/jliljebl/flowblade) - Multitrack video editor for Linux. ![Stars](https://img.shields.io/github/stars/jliljebl/flowblade?style=flat-square&label=%E2%AD%90)
 - [Kdenlive](https://github.com/KDE/kdenlive) - Video editor based on the MLT framework and KDE Frameworks. ![Stars](https://img.shields.io/github/stars/KDE/kdenlive?style=flat-square&label=%E2%AD%90)
 - [Olive](https://github.com/olive-editor/olive) - Non-linear video editor. This snapshot last saw a push on 2024-12-05. Stale: last push 2024-12-05, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/olive-editor/olive?style=flat-square&label=%E2%AD%90)
